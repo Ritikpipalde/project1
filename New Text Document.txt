@@ -1,0 +1,26 @@
+ # FUEL CUNSUMPTION PREDICTION USING MACHINE LEARNING
+
+## Project Overview 
+
+- This project predict vehicle fuel cunsumption using Macine Learning techniques.
+
+## Technologies Used 
+
+- python
+- Pandas 
+-  numpy 
+- Scikit-learn 
+- Flask 
+
+## Project  Sturcture
+
+- Dataset
+- Model 
+- Templates  
+- app.py 
+- encoders.pkl 
+- fuel_cunsumption.pkl 
+
+## Output 
+
+- The model predict vehicle fuel cunsumption based on vehicle input features
